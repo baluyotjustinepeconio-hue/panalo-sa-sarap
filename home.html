@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panalo sa Sarap | Authentic Filipino Food</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #fffaf3;
+    color: #333;
+}
+
+/* NAVBAR */
+nav {
+    background: #b22222;
+    padding: 15px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: #fff;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ffd700;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url('https://images.unsplash.com/photo-1604908176997-431a2d0d7a73');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: #ffd700;
+    color: #b22222;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #fff;
+}
+
+/* SECTION */
+section {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    margin-bottom: 40px;
+    color: #b22222;
+}
+
+/* MENU */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.menu-item {
+    background: #fff;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.menu-item:hover {
+    transform: translateY(-10px);
+}
+
+.menu-item h3 {
+    color: #b22222;
+    margin-bottom: 10px;
+}
+
+.price {
+    color: #228b22;
+    font-weight: bold;
+}
+
+/* ABOUT */
+.about {
+    background: #fff3e0;
+    border-radius: 15px;
+    padding: 40px;
+}
+
+/* CONTACT */
+.contact form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+
+.contact input, 
+.contact textarea {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.contact button {
+    background: #b22222;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact button:hover {
+    background: #8b0000;
+}
+
+/* FOOTER */
+footer {
+    background: #b22222;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav>
+    <h1>Panalo sa Sarap</h1>
+    <ul>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+    <div>
+        <h2>Authentic Filipino Flavors</h2>
+        <p>Panalo sa Sarap – Lutong Bahay, Gawang May Puso.</p>
+        <a href="#menu" class="btn">View Menu</a>
+    </div>
+</div>
+
+<!-- MENU -->
+<section id="menu">
+    <h2 class="section-title">Our Best Sellers</h2>
+    <div class="menu-container">
+        <div class="menu-item">
+            <h3>Adobo</h3>
+            <p>Classic soy-vinegar braised chicken or pork.</p>
+            <p class="price">₱180</p>
+        </div>
+        <div class="menu-item">
+            <h3>Sinigang</h3>
+            <p>Tamarind-based sour soup with fresh vegetables.</p>
+            <p class="price">₱220</p>
+        </div>
+        <div class="menu-item">
+            <h3>Lechon</h3>
+            <p>Crispy roasted pork with rich flavors.</p>
+            <p class="price">₱350</p>
+        </div>
+        <div class="menu-item">
+            <h3>Halo-Halo</h3>
+            <p>Refreshing dessert with shaved ice and sweet toppings.</p>
+            <p class="price">₱120</p>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+        <p>
+        At <strong>Panalo sa Sarap</strong>, we bring authentic Filipino flavors 
+        straight to your table. Inspired by family recipes and traditional cooking, 
+        we serve dishes made with love, passion, and fresh ingredients.
+        </p>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea rows="4" placeholder="Your Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Panalo sa Sarap | All Rights Reserved
+</footer>
+
+</body>
+</html>
